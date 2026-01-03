@@ -1,0 +1,549 @@
+[{
+  "_id": {
+    "$oid": "67af020f442b008ac6481c9f"
+  },
+  "name": "I'm admin",
+  "email": "admin@gmail.com",
+  "password": "$2a$10$fNqDPjGL1O6c9XCmuVM1S.XaJUeVvpPJHeWaUrOgyJ9nSDEJqGTyO",
+  "gender": "MALE",
+  "address": "VietNam",
+  "role": {
+    "$oid": "67af020f442b008ac6481c9a"
+  },
+  "accountType": "LOCAL",
+  "isActive": false,
+  "isDeleted": false,
+  "deletedAt": null,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-02-14T08:42:55.841Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-14T08:42:55.841Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "67af020f442b008ac6481ca0"
+  },
+  "name": "I'm Hỏi Dân IT",
+  "email": "hoidanit@gmail.com",
+  "password": "$2a$10$yd0m94OhEWyDAxXx2nxpZOskNzN8NZFxR9dd7/wn82RuO3VRXmPQ6",
+  "gender": "MALE",
+  "address": "VietNam",
+  "role": {
+    "$oid": "67af020f442b008ac6481c9a"
+  },
+  "accountType": "LOCAL",
+  "isActive": false,
+  "isDeleted": false,
+  "deletedAt": null,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-02-14T08:42:55.841Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-14T08:42:55.841Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "67af020f442b008ac6481ca1"
+  },
+  "name": "I'm normal user",
+  "email": "user@gmail.com",
+  "password": "$2a$10$SwmYeBi7eYttGD80FWeZ0eCUx8BvFgiSLw2hBYnzYk0SVwjFZO4bS",
+  "gender": "MALE",
+  "address": "VietNam",
+  "role": {
+    "$oid": "67af020f442b008ac6481c9b"
+  },
+  "accountType": "LOCAL",
+  "isActive": false,
+  "isDeleted": false,
+  "deletedAt": null,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-02-14T08:42:55.841Z"
+  },
+  "updatedAt": {
+    "$date": "2025-02-14T08:42:55.841Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "67af0805442b008ac6481cbd"
+  },
+  "name": "Tiến Dev",
+  "email": "tienpmath@gmail.com",
+  "password": "$2a$10$XOspEY0/RhfDigFsctaW0Ob.O759nCWy5b91VxN.xRjnUH/5pTUQy",
+  "phone": 944838788,
+  "gender": "male",
+  "address": "Đà Lạt",
+  "role": {
+    "$oid": "67af020f442b008ac6481c9b"
+  },
+  "accountType": "LOCAL",
+  "isActive": true,
+  "codeId": "bf54b29c-0410-41fe-a115-71708fe903b7",
+  "codeExpired": {
+    "$date": "2025-02-16T15:15:27.934Z"
+  },
+  "isDeleted": false,
+  "deletedAt": null,
+  "createdAt": {
+    "$date": "2025-02-14T09:08:21.891Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-03T04:45:24.412Z"
+  },
+  "__v": 0,
+  "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0b2tlbiBsb2dpbiIsImlzcyI6ImZyb20gc2VydmVyIiwiX2lkIjoiNjdhZjA4MDU0NDJiMDA4YWM2NDgxY2JkIiwibmFtZSI6IlRp4bq_biBEZXYiLCJwaG9uZSI6OTQ0ODM4Nzg4LCJlbWFpbCI6InRpZW5wbWF0aEBnbWFpbC5jb20iLCJyb2xlIjp7Il9pZCI6IjY3YWYwMjBmNDQyYjAwOGFjNjQ4MWM5YiIsIm5hbWUiOiJOT1JNQUxfVVNFUiJ9LCJpYXQiOjE3NDA5NzcxMjQsImV4cCI6MTc0NDg2NTEyNH0.3tpBtcz6fOfVWXWO1mgAMK6rKNKjwGUBlMrl3Xl9qz8"
+},
+{
+  "_id": {
+    "$oid": "67c2b77853dfc87cfbfec351"
+  },
+  "name": "Tiến đà lạt",
+  "email": "designdalat@gmail.com",
+  "password": "$2a$10$CLtJpQoelds1h0vHLeKJUelz..dFB.bDgbLLsZ2GeyXsLu36UFnHy",
+  "phone": 944838788,
+  "gender": "male",
+  "address": "Bảo Lộc Tôi yêu",
+  "role": {
+    "$oid": "67af020f442b008ac6481c9b"
+  },
+  "accountType": "LOCAL",
+  "isActive": true,
+  "codeId": "626fbb5f-38c5-44c9-883c-4140e7d4d5d6",
+  "codeExpired": {
+    "$date": "2025-03-01T07:35:00.026Z"
+  },
+  "isDeleted": false,
+  "deletedAt": null,
+  "createdAt": {
+    "$date": "2025-03-01T07:30:00.043Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-01T07:31:00.615Z"
+  },
+  "__v": 0,
+  "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0b2tlbiBsb2dpbiIsImlzcyI6ImZyb20gc2VydmVyIiwiX2lkIjoiNjdjMmI3Nzg1M2RmYzg3Y2ZiZmVjMzUxIiwibmFtZSI6IlRp4bq_biDEkcOgIGzhuqF0IiwicGhvbmUiOjk0NDgzODc4OCwiZW1haWwiOiJkZXNpZ25kYWxhdEBnbWFpbC5jb20iLCJyb2xlIjp7Il9pZCI6IjY3YWYwMjBmNDQyYjAwOGFjNjQ4MWM5YiIsIm5hbWUiOiJOT1JNQUxfVVNFUiJ9LCJpYXQiOjE3NDA4MTQyNjAsImV4cCI6MTc0MDkwMDY2MH0.zy9_8PBfO26nHDjR8ynomEZ4H3S1dPGULZB1JPh5s5Y"
+},
+{
+  "_id": {
+    "$oid": "67c534b3b06e96b9c5ef14b7"
+  },
+  "name": "tiendev",
+  "email": "tiendev88@gmail.com",
+  "password": "$2a$10$ufmYap642TtxBRqh62j1..lF.E/../tLE8eYfxncu9tj1G602ShUe",
+  "phone": 944838788,
+  "gender": "male",
+  "address": "Lâm Đồng",
+  "role": {
+    "$oid": "67af020f442b008ac6481c9b"
+  },
+  "accountType": "LOCAL",
+  "isActive": true,
+  "codeId": "cb54132e-f217-4bd8-9c39-5b0029ab7429",
+  "codeExpired": {
+    "$date": "2025-03-03T04:53:51.412Z"
+  },
+  "isDeleted": false,
+  "deletedAt": null,
+  "createdAt": {
+    "$date": "2025-03-03T04:48:51.432Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-21T12:06:13.543Z"
+  },
+  "__v": 0,
+  "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0b2tlbiBsb2dpbiIsImlzcyI6ImZyb20gc2VydmVyIiwiX2lkIjoiNjdjNTM0YjNiMDZlOTZiOWM1ZWYxNGI3IiwibmFtZSI6InRpZW5kZXYiLCJwaG9uZSI6OTQ0ODM4Nzg4LCJlbWFpbCI6InRpZW5kZXY4OEBnbWFpbC5jb20iLCJyb2xlIjp7Il9pZCI6IjY3YWYwMjBmNDQyYjAwOGFjNjQ4MWM5YiIsIm5hbWUiOiJOT1JNQUxfVVNFUiJ9LCJpYXQiOjE3NjEwNDgzNzMsImV4cCI6MTc2NjIzMjM3M30.5AnmBmCgRE7oUOqaBnefmpl7YKW2Kv2huUUAYD4ZOeI"
+},
+{
+  "_id": {
+    "$oid": "67d8d19eae84704ddace092e"
+  },
+  "name": "Nhật Minh",
+  "email": "dungcunhatminh140@gmail.com",
+  "password": "$2a$10$GomklR7o1JvB1MUVaB0BKucMjwGW.430s7frEgN3XxfnIXu3VSgRa",
+  "phone": 896049059,
+  "gender": "female",
+  "address": "157 đường số 1, Phường 11, Quận Gò Vấp, Tp.HCM",
+  "role": {
+    "$oid": "67af020f442b008ac6481c9b"
+  },
+  "accountType": "LOCAL",
+  "isActive": false,
+  "codeId": "9c559fdd-d870-4b01-986c-27cf75bcadbc",
+  "codeExpired": {
+    "$date": "2025-03-18T03:24:31.627Z"
+  },
+  "isDeleted": false,
+  "deletedAt": null,
+  "createdAt": {
+    "$date": "2025-03-18T01:51:26.523Z"
+  },
+  "updatedAt": {
+    "$date": "2025-03-18T03:19:31.627Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6808d66ee0185b16b8e72a30"
+  },
+  "name": "DỊCH VỤ NUÔI BỆNH",
+  "email": "dinhhiep9001@gmail.com",
+  "password": "$2a$10$rO1vji2oIwwPYlsHGidDW.6QQPvFZhkbYeU/5Bc4egeVU7B4P0kUO",
+  "phone": 968048340,
+  "gender": "male",
+  "address": "ĐÀ LẠT",
+  "role": {
+    "$oid": "67af020f442b008ac6481c9b"
+  },
+  "accountType": "LOCAL",
+  "isActive": true,
+  "codeId": "08123a77-1e50-4f11-a6c4-df88d6b4ee4e",
+  "codeExpired": {
+    "$date": "2025-04-23T12:05:46.539Z"
+  },
+  "isDeleted": false,
+  "deletedAt": null,
+  "createdAt": {
+    "$date": "2025-04-23T12:00:46.559Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-13T12:08:32.370Z"
+  },
+  "__v": 0,
+  "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0b2tlbiBsb2dpbiIsImlzcyI6ImZyb20gc2VydmVyIiwiX2lkIjoiNjgwOGQ2NmVlMDE4NWIxNmI4ZTcyYTMwIiwibmFtZSI6IkThu4pDSCBW4bukIE5Vw5RJIELhu4ZOSCIsInBob25lIjo5NjgwNDgzNDAsImVtYWlsIjoiZGluaGhpZXA5MDAxQGdtYWlsLmNvbSIsInJvbGUiOnsiX2lkIjoiNjdhZjAyMGY0NDJiMDA4YWM2NDgxYzliIiwibmFtZSI6Ik5PUk1BTF9VU0VSIn0sImlhdCI6MTc1NTA4NjkxMiwiZXhwIjoxNzYwMjcwOTEyfQ.lFl66yzgXaH4pCzPzZpakukYN2gYpUrhCqQMZq8r4tM"
+},
+{
+  "_id": {
+    "$oid": "680b2b37194d7c597354c0f6"
+  },
+  "name": "bachhailongvan",
+  "email": "bachhailongvan@gmail.com",
+  "password": "$2a$10$nrmrxtMEsZdluIS/jj.2ouAy5bD91GNmfIzRP.LTTBZCutVmJnJ5C",
+  "phone": 909787022,
+  "gender": "male",
+  "address": "quận 12, hồ chí minh, việt nam",
+  "role": {
+    "$oid": "67af020f442b008ac6481c9b"
+  },
+  "accountType": "LOCAL",
+  "isActive": true,
+  "codeId": "c4fe8192-2d3c-4e76-8820-df5f05091d19",
+  "codeExpired": {
+    "$date": "2025-04-25T06:32:03.393Z"
+  },
+  "isDeleted": false,
+  "deletedAt": null,
+  "createdAt": {
+    "$date": "2025-04-25T06:27:03.414Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-25T06:28:00.481Z"
+  },
+  "__v": 0,
+  "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0b2tlbiBsb2dpbiIsImlzcyI6ImZyb20gc2VydmVyIiwiX2lkIjoiNjgwYjJiMzcxOTRkN2M1OTczNTRjMGY2IiwibmFtZSI6ImJhY2hoYWlsb25ndmFuIiwicGhvbmUiOjkwOTc4NzAyMiwiZW1haWwiOiJiYWNoaGFpbG9uZ3ZhbkBnbWFpbC5jb20iLCJyb2xlIjp7Il9pZCI6IjY3YWYwMjBmNDQyYjAwOGFjNjQ4MWM5YiIsIm5hbWUiOiJOT1JNQUxfVVNFUiJ9LCJpYXQiOjE3NDU1NjI0ODAsImV4cCI6MTc1MDc0NjQ4MH0.k1t9tQacErXRuaDJ1NQbT72BLvHcB1qshUR3RBTQaVE"
+},
+{
+  "_id": {
+    "$oid": "6835849e22ff5626c3d82fb7"
+  },
+  "name": "vanchuyenachau1",
+  "email": "men.vanchuyenachau@gmail.com",
+  "password": "$2a$10$g2K/KZCq1hK2l4JwA3Wdu.YjoLlfa7utgRX8eDexeHtvFtpr/GJ5i",
+  "phone": 914857068,
+  "gender": "male",
+  "address": "Số 35 Thới An 17A, P. Thới An , Quận 12, TP. Hồ Chí Minh.",
+  "role": {
+    "$oid": "67af020f442b008ac6481c9b"
+  },
+  "accountType": "LOCAL",
+  "isActive": true,
+  "codeId": "376332aa-fea8-4ad4-afb7-e3c594d734f7",
+  "codeExpired": {
+    "$date": "2025-05-27T09:28:42.187Z"
+  },
+  "isDeleted": false,
+  "deletedAt": null,
+  "createdAt": {
+    "$date": "2025-05-27T09:23:42.210Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-27T09:24:45.148Z"
+  },
+  "__v": 0,
+  "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0b2tlbiBsb2dpbiIsImlzcyI6ImZyb20gc2VydmVyIiwiX2lkIjoiNjgzNTg0OWUyMmZmNTYyNmMzZDgyZmI3IiwibmFtZSI6InZhbmNodXllbmFjaGF1MSIsInBob25lIjo5MTQ4NTcwNjgsImVtYWlsIjoibWVuLnZhbmNodXllbmFjaGF1QGdtYWlsLmNvbSIsInJvbGUiOnsiX2lkIjoiNjdhZjAyMGY0NDJiMDA4YWM2NDgxYzliIiwibmFtZSI6Ik5PUk1BTF9VU0VSIn0sImlhdCI6MTc0ODMzNzg4NSwiZXhwIjoxNzUzNTIxODg1fQ.SwNs1IFYigCm7qY4eS-aOMfTY1imfm9MDZq8khBA-KE"
+},
+{
+  "_id": {
+    "$oid": "68395aa3f012718886316ae8"
+  },
+  "name": "HỢP THÀNH THỊNH",
+  "email": "htt.itonline04@gmail.com",
+  "password": "$2a$10$QeLHsW/LicZLhfD8idmtf.dHm7.lvVahoyfvORsWOZWXI.yxrA9EW",
+  "phone": 902143341,
+  "gender": "male",
+  "address": "406/55 Cộng Hòa, Phường 13, Quận Tân Bình, Thành Phố Hồ Chí Minh",
+  "role": {
+    "$oid": "67af020f442b008ac6481c9b"
+  },
+  "accountType": "LOCAL",
+  "isActive": true,
+  "codeId": "c29bcbe2-7642-4aa0-8bc1-4dfe6aa20d18",
+  "codeExpired": {
+    "$date": "2025-06-02T09:28:58.424Z"
+  },
+  "isDeleted": false,
+  "deletedAt": null,
+  "createdAt": {
+    "$date": "2025-05-30T07:13:39.808Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-02T09:24:26.378Z"
+  },
+  "__v": 0,
+  "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0b2tlbiBsb2dpbiIsImlzcyI6ImZyb20gc2VydmVyIiwiX2lkIjoiNjgzOTVhYTNmMDEyNzE4ODg2MzE2YWU4IiwibmFtZSI6Ikjhu6JQIFRIw4BOSCBUSOG7ik5IIiwicGhvbmUiOjkwMjE0MzM0MSwiZW1haWwiOiJodHQuaXRvbmxpbmUwNEBnbWFpbC5jb20iLCJyb2xlIjp7Il9pZCI6IjY3YWYwMjBmNDQyYjAwOGFjNjQ4MWM5YiIsIm5hbWUiOiJOT1JNQUxfVVNFUiJ9LCJpYXQiOjE3NDg4NTYyNjYsImV4cCI6MTc1NDA0MDI2Nn0.filE3ZzKazgLvpuCRT7LVvVxSJVewXA4yt0eUzOQ9dU"
+},
+{
+  "_id": {
+    "$oid": "684008d7e0d996aae838b343"
+  },
+  "name": "tinh vo",
+  "email": "tinhvo1984.trieuan@gmail.com",
+  "password": "$2a$10$RbkNPHxyo.HDXbCUpPxwP.dt/Z6aF1r72s.tWTcdJu9OMo0frkSqK",
+  "phone": 909090622,
+  "gender": "other",
+  "address": "403/38/55 Trần Thị ",
+  "role": {
+    "$oid": "67af020f442b008ac6481c9b"
+  },
+  "accountType": "LOCAL",
+  "isActive": true,
+  "codeId": "b5cec4db-a7d8-46f2-b46c-6e58c0183f18",
+  "codeExpired": {
+    "$date": "2025-06-04T08:58:15.294Z"
+  },
+  "isDeleted": false,
+  "deletedAt": null,
+  "createdAt": {
+    "$date": "2025-06-04T08:50:31.338Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-04T08:53:33.723Z"
+  },
+  "__v": 0,
+  "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0b2tlbiBsb2dpbiIsImlzcyI6ImZyb20gc2VydmVyIiwiX2lkIjoiNjg0MDA4ZDdlMGQ5OTZhYWU4MzhiMzQzIiwibmFtZSI6InRpbmggdm8iLCJwaG9uZSI6OTA5MDkwNjIyLCJlbWFpbCI6InRpbmh2bzE5ODQudHJpZXVhbkBnbWFpbC5jb20iLCJyb2xlIjp7Il9pZCI6IjY3YWYwMjBmNDQyYjAwOGFjNjQ4MWM5YiIsIm5hbWUiOiJOT1JNQUxfVVNFUiJ9LCJpYXQiOjE3NDkwMjcyMTMsImV4cCI6MTc1NDIxMTIxM30.nzwQy0iUx9UMnpuHKORdJjcE54VlLjwL4fwf--uB9LU"
+},
+{
+  "_id": {
+    "$oid": "684008d7e0d996aae838b345"
+  },
+  "name": "tinh vo",
+  "email": "tinhvo1984.trieuan@gmail.com",
+  "password": "$2a$10$PVJQj/7mbTkt/7qjj8/jDepRbJ8vPfBjLN6PZ621RLfDJMuhGTsz6",
+  "phone": 909090622,
+  "gender": "other",
+  "address": "403/38/55 Trần Thị ",
+  "role": {
+    "$oid": "67af020f442b008ac6481c9b"
+  },
+  "accountType": "LOCAL",
+  "isActive": false,
+  "codeId": "dac13ea1-1bd6-47fd-a632-db0b02c44bd7",
+  "codeExpired": {
+    "$date": "2025-06-04T08:55:31.487Z"
+  },
+  "isDeleted": false,
+  "deletedAt": null,
+  "createdAt": {
+    "$date": "2025-06-04T08:50:31.490Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-04T08:50:31.490Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6842624e3ec1af8d07a401c5"
+  },
+  "name": "Thanh Phạm",
+  "email": "thanhthanh210921@gmail.com",
+  "password": "$2a$10$V2ULKHeF3uJXJCBmw/Ow6O0rCcEXfKt4lEPg/S/R0CyoQHkypQIuq",
+  "phone": 931489135,
+  "gender": "female",
+  "address": "Quận 12, TP.HCM",
+  "role": {
+    "$oid": "67af020f442b008ac6481c9b"
+  },
+  "accountType": "LOCAL",
+  "isActive": true,
+  "codeId": "c07e0f60-0bb0-4d2f-bb14-f32309893f4a",
+  "codeExpired": {
+    "$date": "2025-06-06T03:41:46.742Z"
+  },
+  "isDeleted": false,
+  "deletedAt": null,
+  "createdAt": {
+    "$date": "2025-06-06T03:36:46.758Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-06T03:37:31.018Z"
+  },
+  "__v": 0,
+  "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0b2tlbiBsb2dpbiIsImlzcyI6ImZyb20gc2VydmVyIiwiX2lkIjoiNjg0MjYyNGUzZWMxYWY4ZDA3YTQwMWM1IiwibmFtZSI6IlRoYW5oIFBo4bqhbSIsInBob25lIjo5MzE0ODkxMzUsImVtYWlsIjoidGhhbmh0aGFuaDIxMDkyMUBnbWFpbC5jb20iLCJyb2xlIjp7Il9pZCI6IjY3YWYwMjBmNDQyYjAwOGFjNjQ4MWM5YiIsIm5hbWUiOiJOT1JNQUxfVVNFUiJ9LCJpYXQiOjE3NDkxODEwNTEsImV4cCI6MTc1NDM2NTA1MX0.NhV6ilr5xH3aE5CVR3ZPXYlhaXHIBmAeN3swkUpWHEU"
+},
+{
+  "_id": {
+    "$oid": "6845098b7938b5fff88d87c9"
+  },
+  "name": "Siêu Thị Giày Bảo Hộ",
+  "email": "hung.vnmedia1@gmail.com",
+  "password": "$2a$10$k3obGybT2BeRGXZ/3GVYLurcsWsEZc2atc39VBFiP01D6x2SJk7cm",
+  "phone": 965025349,
+  "gender": "male",
+  "address": "Hồ Chí Minh",
+  "role": {
+    "$oid": "67af020f442b008ac6481c9b"
+  },
+  "accountType": "LOCAL",
+  "isActive": true,
+  "codeId": "114d1d14-2d8f-449f-a6a6-c7811c54bf14",
+  "codeExpired": {
+    "$date": "2025-06-08T03:59:51.605Z"
+  },
+  "isDeleted": false,
+  "deletedAt": null,
+  "createdAt": {
+    "$date": "2025-06-08T03:54:51.621Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-24T15:15:54.470Z"
+  },
+  "__v": 0,
+  "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0b2tlbiBsb2dpbiIsImlzcyI6ImZyb20gc2VydmVyIiwiX2lkIjoiNjg0NTA5OGI3OTM4YjVmZmY4OGQ4N2M5IiwibmFtZSI6IlNpw6p1IFRo4buLIEdpw6B5IELhuqNvIEjhu5kiLCJwaG9uZSI6OTY1MDI1MzQ5LCJlbWFpbCI6Imh1bmcudm5tZWRpYTFAZ21haWwuY29tIiwicm9sZSI6eyJfaWQiOiI2N2FmMDIwZjQ0MmIwMDhhYzY0ODFjOWIiLCJuYW1lIjoiTk9STUFMX1VTRVIifSwiaWF0IjoxNzYxMzE4OTU0LCJleHAiOjE3NjY1MDI5NTR9._NFvBq7rGfOYxNjowoih7w6l38n9pi20zMhlC7CoD4U"
+},
+{
+  "_id": {
+    "$oid": "687642534af5a1f165c26ae7"
+  },
+  "name": "Co Tranh Lop Nha",
+  "email": "kimvietlong.co@gmail.com",
+  "password": "$2a$10$ErFLFef9o67op80NqkTxZumbi88r08Ent84HV8edWZLruthv2xO0e",
+  "phone": 917301166,
+  "gender": "male",
+  "address": "Thong Nhat, Dong Nai",
+  "role": {
+    "$oid": "67af020f442b008ac6481c9b"
+  },
+  "accountType": "LOCAL",
+  "isActive": true,
+  "codeId": "c31466d2-7924-4fef-a15d-e764a5c69114",
+  "codeExpired": {
+    "$date": "2025-07-15T12:03:11.604Z"
+  },
+  "isDeleted": false,
+  "deletedAt": null,
+  "createdAt": {
+    "$date": "2025-07-15T11:58:11.624Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-15T11:59:10.656Z"
+  },
+  "__v": 0,
+  "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0b2tlbiBsb2dpbiIsImlzcyI6ImZyb20gc2VydmVyIiwiX2lkIjoiNjg3NjQyNTM0YWY1YTFmMTY1YzI2YWU3IiwibmFtZSI6IkNvIFRyYW5oIExvcCBOaGEiLCJwaG9uZSI6OTE3MzAxMTY2LCJlbWFpbCI6ImtpbXZpZXRsb25nLmNvQGdtYWlsLmNvbSIsInJvbGUiOnsiX2lkIjoiNjdhZjAyMGY0NDJiMDA4YWM2NDgxYzliIiwibmFtZSI6Ik5PUk1BTF9VU0VSIn0sImlhdCI6MTc1MjU4MDc1MCwiZXhwIjoxNzU3NzY0NzUwfQ.K_tMUm9Gtd098FlEjKuGAAEtVk6E17sQjQg10gA7s_g"
+},
+{
+  "_id": {
+    "$oid": "68838de94fa84fe5153418e4"
+  },
+  "name": "tiendev68",
+  "email": "tiendev68@gmail.com",
+  "password": "$2a$10$Sv6ZPvl5nTJaregMK8/Jgu.n7U3sEprjmLZ0IhKFT6W3bOCcGGecC",
+  "phone": 944838788,
+  "gender": "male",
+  "address": "Đà Lạt",
+  "role": {
+    "$oid": "67af020f442b008ac6481c9b"
+  },
+  "accountType": "LOCAL",
+  "isActive": false,
+  "codeId": "bf820db4-e0e8-4acf-9318-6fbcc6c9223d",
+  "codeExpired": {
+    "$date": "2025-07-25T14:05:09.455Z"
+  },
+  "isDeleted": false,
+  "deletedAt": null,
+  "createdAt": {
+    "$date": "2025-07-25T14:00:09.475Z"
+  },
+  "updatedAt": {
+    "$date": "2025-07-25T14:00:09.475Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6883947a4fa84fe5153418e8"
+  },
+  "name": "Tiến Dev",
+  "email": "tiendev368@gmail.com",
+  "password": "$2a$10$d91yOSYFHnjQGermrz6H3OmTzVVpbrGEL4AzLsxPhgIjTuX3DQCZa",
+  "phone": 944838788,
+  "gender": "male",
+  "address": "Đà Lạt",
+  "role": {
+    "$oid": "67af020f442b008ac6481c9b"
+  },
+  "accountType": "LOCAL",
+  "isActive": true,
+  "codeId": "07029100-e558-4abd-9ebb-495534593934",
+  "codeExpired": {
+    "$date": "2025-07-25T14:33:10.137Z"
+  },
+  "isDeleted": false,
+  "deletedAt": null,
+  "createdAt": {
+    "$date": "2025-07-25T14:28:10.140Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-21T14:10:23.635Z"
+  },
+  "__v": 0,
+  "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0b2tlbiBsb2dpbiIsImlzcyI6ImZyb20gc2VydmVyIiwiX2lkIjoiNjg4Mzk0N2E0ZmE4NGZlNTE1MzQxOGU4IiwibmFtZSI6IlRp4bq_biBEZXYiLCJwaG9uZSI6OTQ0ODM4Nzg4LCJlbWFpbCI6InRpZW5kZXYzNjhAZ21haWwuY29tIiwicm9sZSI6eyJfaWQiOiI2N2FmMDIwZjQ0MmIwMDhhYzY0ODFjOWIiLCJuYW1lIjoiTk9STUFMX1VTRVIifSwiaWF0IjoxNzYxMDU1ODIzLCJleHAiOjE3NjYyMzk4MjN9.foxjtpvBVemmuY5W0bX825K9FpGgWje95xvOEEF4Nu4"
+},
+{
+  "_id": {
+    "$oid": "68b3b76605292bd46cea64a7"
+  },
+  "name": "PHẠM HƯNG",
+  "email": "dinhhiep9002@gmail.com",
+  "password": "$2a$10$pfcm85wvYbT6JeF6QOX50eS2wu7fO5/xTP/BYPXw9sc8qJiutMd9C",
+  "phone": 968048340,
+  "gender": "male",
+  "address": "ĐÀ LẠT",
+  "role": {
+    "$oid": "67af020f442b008ac6481c9b"
+  },
+  "accountType": "LOCAL",
+  "isActive": true,
+  "codeId": "b3cf7a65-eed1-4fcb-bfbd-ca69981b3949",
+  "codeExpired": {
+    "$date": "2025-08-31T02:50:58.321Z"
+  },
+  "isDeleted": false,
+  "deletedAt": null,
+  "createdAt": {
+    "$date": "2025-08-31T02:45:58.336Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-31T02:47:46.322Z"
+  },
+  "__v": 0,
+  "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0b2tlbiBsb2dpbiIsImlzcyI6ImZyb20gc2VydmVyIiwiX2lkIjoiNjhiM2I3NjYwNTI5MmJkNDZjZWE2NGE3IiwibmFtZSI6IlBI4bqgTSBIxq9ORyIsInBob25lIjo5NjgwNDgzNDAsImVtYWlsIjoiZGluaGhpZXA5MDAyQGdtYWlsLmNvbSIsInJvbGUiOnsiX2lkIjoiNjdhZjAyMGY0NDJiMDA4YWM2NDgxYzliIiwibmFtZSI6Ik5PUk1BTF9VU0VSIn0sImlhdCI6MTc1NjYwODQ2NiwiZXhwIjoxNzYxNzkyNDY2fQ.P66ZCvbmZSQYeqzLNMPfHZBdqNo-iyIoi8yIL2aJcRk"
+}]
